@@ -21,7 +21,7 @@ Every column is listed in `datapackage.json`. Records join on their ids (for exa
 
 ## Writings by Adam Daley Wilson
 
-1. [Artist-Placed Public Document Art and Courts as Our Last Human Place](artist-placed-public-document-art-and-courts-as-our-last-human-place-adam-daley-wilson-2026.pdf). Chapter 1, pages 31 to 54, in *Bureaucratic Realism*, edited by Meg Duguid, Ted Hiebert and Duncan MacKenzie (Toronto: Noxious Sector Press, 2026). Copyright Adam Daley Wilson. The whole book is a [free download from the publisher](https://noxioussector.net/press.php).
+1. [Artist-Placed Public Document Art and Courts as Our Last Human Place](artist-placed-public-document-art-and-courts-as-our-last-human-place-adam-daley-wilson-2026.pdf). Chapter 1, pages 31 to 54, in *Bureaucratic Realism*, edited by Meg Duguid, Ted Hiebert and Duncan MacKenzie (Toronto: Noxious Sector Press, 2026). Copyright Adam Daley Wilson. The whole book is a [free download from the publisher](https://noxioussector.net/press.php); the publisher's [PDF opens at the chapter here](https://noxioussector.net/press/BureaucraticRealism.pdf#page=38).
 2. [The Citizen Methods: What a Citizen Can Do](the-citizen-methods-adam-daley-wilson-2026.pdf) (2026). https://doi.org/10.2139/ssrn.7314184
 3. [The Citizen Questions: What Can Government Still Do?](the-citizen-questions-adam-daley-wilson-2026.pdf) (2026). https://doi.org/10.2139/ssrn.7456359
 4. [Conceptual Theory Art as a Method for Interdisciplinary Research, Hypothesis, and Critical Analysis Both Within and Beyond Traditional Western Social Sciences](conceptual-theory-art-as-a-method-adam-daley-wilson-2024.pdf) (2024). https://doi.org/10.2139/ssrn.4913371
