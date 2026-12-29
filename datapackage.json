@@ -1,9 +1,9 @@
 {
  "name": "adam-daley-wilson-relational-catalogue",
  "title": "Adam Daley Wilson Relational Catalogue: open dataset",
- "description": "The open dataset of the Adam Daley Wilson Relational Catalogue: 747 works, 273 writings, 65 performances, 15 exhibitions and 35 coined terms by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 4143 connections between them, each with its reason and evidence, and 19769 readings through 37 vectors (philosophy, law, language, science, art history and more). Source tiers: A = stated by Adam Daley Wilson; B = stated by a third party; C = inferred from the evidence. Status \"proposed\" means that a person has not yet confirmed it. An empty cell means that the archive does not know.",
+ "description": "The open dataset of the Adam Daley Wilson Relational Catalogue: 751 artworks, 300 writings, 59 individual performances, 15 exhibitions and 37 terms and ideas by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 3,458 connections between them in the tables, each with its reason and evidence, and 19566 readings through 37 vectors (philosophy, law, language, science, art history and more). What the tables hold: all 751 artworks (4 works that the site keeps apart are listed without ideas or connections), 273 of the 300 writings and 35 of the 37 terms and ideas (the other writings and terms are kept apart on the site and are not in the tables); 65 rows for the 59 individual performances, because parts of larger performances and second entries have rows of their own; and 3,458 of the 16,151 recorded connections, the ones that say something about two records in the tables (a photograph of a work is not repeated). Of the 751 artworks in the table, 750 have a year, 678 a medium in a source’s own words (748 have a kind of medium) and 350 a size; the rest are named in the column not_yet_recorded. Source tiers: A = stated by Adam Daley Wilson; B = stated by a third party; C = inferred from the evidence. Status \"proposed\" means that a person has not yet confirmed it. An empty cell means that the archive does not know.",
  "homepage": "https://adamdaleywilson-relational-catalogue.org/",
- "version": "2026-12-28",
+ "version": "2026-12-29",
  "keywords": [
   "conceptual art",
   "text-based art",
@@ -26,12 +26,12 @@
    "name": "works",
    "path": "works.csv",
    "title": "Works",
-   "description": "Each work: title, year, medium, size, the ideas and vectors it is read through, and its address.",
+   "description": "Each work: title, year, medium and size, each with whose word it is and where it was read; what is not yet recorded; the ideas and vectors it is read through; and its address.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 359080,
-   "rows": 747,
+   "bytes": 584137,
+   "rows": 751,
    "schema": {
     "fields": [
      {
@@ -63,6 +63,10 @@
       "type": "string"
      },
      {
+      "name": "date_source",
+      "type": "string"
+     },
+     {
       "name": "mediums",
       "type": "string"
      },
@@ -71,7 +75,27 @@
       "type": "string"
      },
      {
+      "name": "medium_source_tier",
+      "type": "string"
+     },
+     {
+      "name": "medium_source",
+      "type": "string"
+     },
+     {
       "name": "dimensions",
+      "type": "string"
+     },
+     {
+      "name": "dimensions_source_tier",
+      "type": "string"
+     },
+     {
+      "name": "dimensions_source",
+      "type": "string"
+     },
+     {
+      "name": "not_yet_recorded",
       "type": "string"
      },
      {
@@ -105,7 +129,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 104510,
+   "bytes": 104509,
    "rows": 273,
    "schema": {
     "fields": [
@@ -160,16 +184,20 @@
    "name": "performances",
    "path": "performances.csv",
    "title": "Performances",
-   "description": "Performances and actions, with dates and places.",
+   "description": "Performances and actions, with dates and places. The column \"counting\" says which rows are individual performances, which are parts of a larger one, and which are second entries.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 36737,
+   "bytes": 37874,
    "rows": 65,
    "schema": {
     "fields": [
      {
       "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "counting",
       "type": "string"
      },
      {
@@ -329,8 +357,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 8953179,
-   "rows": 19769,
+   "bytes": 10938451,
+   "rows": 19566,
    "schema": {
     "fields": [
      {
@@ -376,12 +404,12 @@
    "name": "readings",
    "path": "readings.csv",
    "title": "Readings",
-   "description": "Works read together: why they belong together and the evidence.",
+   "description": "Works read together: why they belong together and the evidence. Each reading has one permanent number.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 1470403,
-   "rows": 2090,
+   "bytes": 1589452,
+   "rows": 2063,
    "schema": {
     "fields": [
      {
@@ -420,15 +448,58 @@
    }
   },
   {
-   "name": "connections",
-   "path": "connections.csv",
-   "title": "Connections",
-   "description": "Connections between two records: the relation, why, the evidence, whose statement it is and how strong.",
+   "name": "reading_numbers",
+   "path": "reading_numbers.csv",
+   "title": "Reading_numbers",
+   "description": "The permanent number of every reading of works together published here since December 28, 2026. A withdrawn reading keeps its number, which is never used again. The table published on December 29, 2026 and the copy at Zenodo of December 27, 2026 numbered most readings differently: find a number from either in its column, and the permanent number is in the first.",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 2050668,
-   "rows": 4143,
+   "bytes": 152135,
+   "rows": 2093,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "withdrawn_on",
+      "type": "string"
+     },
+     {
+      "name": "first_published",
+      "type": "string"
+     },
+     {
+      "name": "number_in_table_of_2026_12_29",
+      "type": "string"
+     },
+     {
+      "name": "number_in_zenodo_copy_of_2026_12_27",
+      "type": "string"
+     },
+     {
+      "name": "work_ids",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "connections",
+   "path": "connections.csv",
+   "title": "Connections",
+   "description": "Connections between two records: the relation, why, the evidence, whose statement it is and how strong. Every quotation in the evidence says whose words it is: the artist’s, on the work, a named third party’s, or this catalogue’s description. Where nothing outside the catalogue supports a reading, it says that it is our own.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2216070,
+   "rows": 3458,
    "schema": {
     "fields": [
      {
@@ -479,6 +550,41 @@
    }
   },
   {
+   "name": "mentions",
+   "path": "mentions.csv",
+   "title": "Mentions",
+   "description": "Records whose title, tag, post or photograph contains one of the artist’s terms. Plain mentions, not counted as connections.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 125765,
+   "rows": 677,
+   "schema": {
+    "fields": [
+     {
+      "name": "from_id",
+      "type": "string"
+     },
+     {
+      "name": "from_title",
+      "type": "string"
+     },
+     {
+      "name": "names_term_id",
+      "type": "string"
+     },
+     {
+      "name": "names_term",
+      "type": "string"
+     },
+     {
+      "name": "where_found",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "sources",
    "path": "sources.csv",
    "title": "Sources",
@@ -486,7 +592,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 48477,
+   "bytes": 48514,
    "rows": 215,
    "schema": {
     "fields": [
@@ -516,6 +622,57 @@
      },
      {
       "name": "read_beside_ids",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "places",
+   "path": "places.csv",
+   "title": "Places",
+   "description": "Places and institutions in the records, each with its Wikidata, Getty and VIAF number where one is known.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 5310,
+   "rows": 39,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "wikidata",
+      "type": "string"
+     },
+     {
+      "name": "getty_tgn",
+      "type": "string"
+     },
+     {
+      "name": "viaf",
+      "type": "string"
+     },
+     {
+      "name": "identifiers_from",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
       "type": "string"
      }
     ]

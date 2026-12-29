@@ -5,7 +5,35 @@ title: "Adam Daley Wilson Relational Catalogue: open dataset"
 authors:
   - family-names: "Daley Wilson"
     given-names: "Adam"
-version: "2026-12-28"
-date-released: 2026-12-28
+    orcid: "https://orcid.org/0009-0007-2670-948X"
+version: "2026-12-29"
+date-released: 2026-12-29
 url: "https://adamdaleywilson-relational-catalogue.org/open-data/"
-abstract: "The open dataset of the Adam Daley Wilson Relational Catalogue: 747 works, 273 writings, 65 performances, 15 exhibitions and 35 coined terms by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 4143 connections between them, each with its reason and evidence, and 19769 readings through 37 vectors (philosophy, law, language, science, art history and more)."
+abstract: "The open dataset of the Adam Daley Wilson Relational Catalogue: 751 artworks, 300 writings, 59 individual performances, 15 exhibitions and 37 terms and ideas by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 3,458 connections between them in the tables, each with its reason and evidence, and 19566 readings through 37 vectors (philosophy, law, language, science, art history and more)."
+doi: 10.5281/zenodo.25767074
+license: CC-BY-4.0
+repository-code: "https://github.com/adamdaleywilson/relational-catalogue"
+references:
+  - type: generic
+    title: "Artist-Placed Public Document Art and Courts as Our Last Human Place"
+    authors:
+      - family-names: "Daley Wilson"
+        given-names: "Adam"
+        orcid: "https://orcid.org/0009-0007-2670-948X"
+    collection-title: "Bureaucratic Realism"
+    editors:
+      - family-names: "Duguid"
+        given-names: "Meg"
+      - family-names: "Hiebert"
+        given-names: "Ted"
+      - family-names: "MacKenzie"
+        given-names: "Duncan"
+    publisher:
+      name: "Noxious Sector Press"
+      city: "Toronto"
+    year: 2026
+    start: 31
+    end: 54
+    isbn: "9781990766084"
+    doi: 10.5281/zenodo.25735542
+    notes: "Chapter 1. Publisher's category: Art / Theory / Philosophy. Canadiana 20260282456. N72.P6 B87 2026. DDC 700/.4581. Softcover and free PDF from the publisher."

@@ -1,0 +1,40 @@
+﻿id,kind,name,wikidata,getty_tgn,viaf,identifiers_from,status,address
+G-000005,place,Barcelona,Q1492,7007426,124213732,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000005/
+G-000007,place,Brussels,Q239,7007868,316429234,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000007/
+G-000003,place,Chicago,Q1297,7013596,126028111,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000003/
+G-000011,place,His studio (where it is is not recorded),,,,,proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000011/
+G-000009,place,London,Q84,7011781,261467287,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000009/
+G-000002,place,Los Angeles,Q65,7023900,233013566,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000002/
+G-000006,place,Madrid,Q2807,7010413,155864429,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000006/
+G-000008,place,New York,Q60,7007567,266415900,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000008/
+G-000004,place,Paris,Q90,7008038,158822968,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000004/
+G-000010,place,"Portland, Maine",Q49201,,128452415,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000010/
+G-000001,place,The Hague,Q36600,7006810,151996116,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/g/G-000001/
+I-900006,institution,ArtFacts,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900006/
+I-000008,institution,Artforum,Q386599,,180740639,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000008/
+I-900009,institution,Arts & Conversations Gallery (West Palm Beach),,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900009/
+I-900010,institution,Barker Hangar (Santa Monica),,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900010/
+I-900012,institution,"Brooklyn Expo Center (Brooklyn, New York)",,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900012/
+I-000015,institution,Chicago DCASE,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000015/
+I-000013,institution,Chicago Gallery News,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000013/
+I-000006,institution,"Cove Street Arts (Portland, Maine)",,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000006/
+I-900008,institution,"Creative Portland Gallery (Portland, Maine)",,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900008/
+I-000001,institution,Engage Projects (Chicago),Q142365506,,,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000001/
+I-000002,institution,EXPO Chicago,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000002/
+I-900005,institution,Los Angeles Times,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900005/
+I-000005,institution,Maine Arts Commission,Q6736313,,,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000005/
+I-900003,institution,Meer,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900003/
+I-000009,institution,Mousse Magazine,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000009/
+I-900002,institution,MutualArt,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900002/
+I-000011,institution,New Art Examiner,Q7005374,,,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000011/
+I-000010,institution,Newcity,Q17071608,,,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000010/
+I-900004,institution,NEWS CENTER Maine,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900004/
+I-900001,institution,Noxious Sector Press,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900001/
+I-000014,institution,Saatchi Art,Q23808448,,,"Wikidata, matched by name (tier B)",proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000014/
+I-900013,institution,SSRN,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900013/
+I-900007,institution,The Boydell Press,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900007/
+I-000003,institution,The Other Art Fair,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000003/
+I-000012,institution,The Visualist,,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000012/
+I-900011,institution,Truman Brewery (London),,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-900011/
+I-000004,institution,Union of Maine Visual Artists (UMVA),,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000004/
+I-000007,institution,Visual Arts Alliance (Houston),,,,,proposed,https://adamdaleywilson-relational-catalogue.org/i/I-000007/
