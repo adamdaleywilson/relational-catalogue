@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this dataset as below."
+type: dataset
+title: "Adam Daley Wilson Relational Catalogue: open dataset"
+authors:
+  - family-names: "Daley Wilson"
+    given-names: "Adam"
+version: "2026-12-28"
+date-released: 2026-12-28
+url: "https://adamdaleywilson-relational-catalogue.org/open-data/"
+abstract: "The open dataset of the Adam Daley Wilson Relational Catalogue: 747 works, 273 writings, 65 performances, 15 exhibitions and 35 coined terms by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 4143 connections between them, each with its reason and evidence, and 19769 readings through 37 vectors (philosophy, law, language, science, art history and more)."

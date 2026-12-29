@@ -1,0 +1,525 @@
+{
+ "name": "adam-daley-wilson-relational-catalogue",
+ "title": "Adam Daley Wilson Relational Catalogue: open dataset",
+ "description": "The open dataset of the Adam Daley Wilson Relational Catalogue: 747 works, 273 writings, 65 performances, 15 exhibitions and 35 coined terms by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 4143 connections between them, each with its reason and evidence, and 19769 readings through 37 vectors (philosophy, law, language, science, art history and more). Source tiers: A = stated by Adam Daley Wilson; B = stated by a third party; C = inferred from the evidence. Status \"proposed\" means that a person has not yet confirmed it. An empty cell means that the archive does not know.",
+ "homepage": "https://adamdaleywilson-relational-catalogue.org/",
+ "version": "2026-12-28",
+ "keywords": [
+  "conceptual art",
+  "text-based art",
+  "catalogue raisonné",
+  "art and law",
+  "digital humanities",
+  "knowledge graph",
+  "art history",
+  "provenance",
+  "Adam Daley Wilson"
+ ],
+ "contributors": [
+  {
+   "title": "Adam Daley Wilson",
+   "role": "author"
+  }
+ ],
+ "resources": [
+  {
+   "name": "works",
+   "path": "works.csv",
+   "title": "Works",
+   "description": "Each work: title, year, medium, size, the ideas and vectors it is read through, and its address.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 359080,
+   "rows": 747,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "artwork_number",
+      "type": "integer"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "year_is_estimate",
+      "type": "string"
+     },
+     {
+      "name": "date_as_recorded",
+      "type": "string"
+     },
+     {
+      "name": "date_source_tier",
+      "type": "string"
+     },
+     {
+      "name": "mediums",
+      "type": "string"
+     },
+     {
+      "name": "medium_as_recorded",
+      "type": "string"
+     },
+     {
+      "name": "dimensions",
+      "type": "string"
+     },
+     {
+      "name": "concepts",
+      "type": "string"
+     },
+     {
+      "name": "vectors",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     },
+     {
+      "name": "picture",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "writings",
+   "path": "writings.csv",
+   "title": "Writings",
+   "description": "Essays, papers and posts by Adam Daley Wilson, with where each was first published.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 104510,
+   "rows": 273,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "date_published",
+      "type": "string"
+     },
+     {
+      "name": "platform",
+      "type": "string"
+     },
+     {
+      "name": "words",
+      "type": "integer"
+     },
+     {
+      "name": "concepts",
+      "type": "string"
+     },
+     {
+      "name": "vectors",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     },
+     {
+      "name": "first_published_at",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "performances",
+   "path": "performances.csv",
+   "title": "Performances",
+   "description": "Performances and actions, with dates and places.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 36737,
+   "rows": 65,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "other_titles",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "dates",
+      "type": "string"
+     },
+     {
+      "name": "date_start",
+      "type": "string"
+     },
+     {
+      "name": "date_end",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string"
+     },
+     {
+      "name": "form",
+      "type": "string"
+     },
+     {
+      "name": "within",
+      "type": "string"
+     },
+     {
+      "name": "documentation",
+      "type": "string"
+     },
+     {
+      "name": "described_as",
+      "type": "string"
+     },
+     {
+      "name": "vectors",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "exhibitions",
+   "path": "exhibitions.csv",
+   "title": "Exhibitions",
+   "description": "Exhibitions, with dates and venues.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2729,
+   "rows": 15,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "date_start",
+      "type": "string"
+     },
+     {
+      "name": "date_end",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "concepts",
+   "path": "concepts.csv",
+   "title": "Concepts",
+   "description": "Terms Adam Daley Wilson coined or defined, each with its meaning and first dated use.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 13355,
+   "rows": 35,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "term",
+      "type": "string"
+     },
+     {
+      "name": "meaning",
+      "type": "string"
+     },
+     {
+      "name": "first_dated_use",
+      "type": "string"
+     },
+     {
+      "name": "works_and_writings_read_through_it",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vectors",
+   "path": "vectors.csv",
+   "title": "Vectors",
+   "description": "Each reading of a work through one term of one of the 37 vectors, with why.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 8953179,
+   "rows": 19769,
+   "schema": {
+    "fields": [
+     {
+      "name": "vector",
+      "type": "string"
+     },
+     {
+      "name": "sub_area",
+      "type": "string"
+     },
+     {
+      "name": "term",
+      "type": "string"
+     },
+     {
+      "name": "meaning_of_term",
+      "type": "string"
+     },
+     {
+      "name": "work_id",
+      "type": "string"
+     },
+     {
+      "name": "work_title",
+      "type": "string"
+     },
+     {
+      "name": "why",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "readings",
+   "path": "readings.csv",
+   "title": "Readings",
+   "description": "Works read together: why they belong together and the evidence.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1470403,
+   "rows": 2090,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "work_ids",
+      "type": "string"
+     },
+     {
+      "name": "work_titles",
+      "type": "string"
+     },
+     {
+      "name": "why_they_belong_together",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "terms",
+      "type": "string"
+     },
+     {
+      "name": "mediums",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "connections",
+   "path": "connections.csv",
+   "title": "Connections",
+   "description": "Connections between two records: the relation, why, the evidence, whose statement it is and how strong.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2050668,
+   "rows": 4143,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "from_id",
+      "type": "string"
+     },
+     {
+      "name": "from_title",
+      "type": "string"
+     },
+     {
+      "name": "relation",
+      "type": "string"
+     },
+     {
+      "name": "to_id",
+      "type": "string"
+     },
+     {
+      "name": "to_title",
+      "type": "string"
+     },
+     {
+      "name": "why",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "source_tier",
+      "type": "string"
+     },
+     {
+      "name": "strength",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sources",
+   "path": "sources.csv",
+   "title": "Sources",
+   "description": "The annotated reading guide: outside sources by vector, and works to read each beside.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 48477,
+   "rows": 215,
+   "schema": {
+    "fields": [
+     {
+      "name": "vector",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "publisher",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "why_it_matters",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     },
+     {
+      "name": "read_beside_ids",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}
