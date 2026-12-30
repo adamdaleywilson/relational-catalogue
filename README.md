@@ -35,7 +35,7 @@ Adam Daley Wilson is a conceptual artist, appellate lawyer, and art and constitu
 - Artforum listed two of them as "Must See" in Chicago: [*Already Gone*, 2021](https://web.archive.org/web/20210923153427/https://www.artforum.com/artguide/aspect-ratio-10824/already-gone-190781) and [*This Is Text Based Art*, 2023](https://web.archive.org/web/20230418080600/https://www.artforum.com/artguide/engage-projects-10824/this-is-text-based-art-209556). The gallery lists both on [its press page for Adam Daley Wilson](https://www.engage-projects.com/adam-daley-wilson-press.html).
 - Reviews: Michel Ségard, New Art Examiner 35, no. 3 (2021), 44 to 47; Teddy Sandler, [Newcity Art, June 26, 2025](https://art.newcity.com/2025/06/26/the-artists-verdict-a-review-of-adam-daley-wilson-at-engage-projects/). Mousse Magazine showed [*This Is Text Based Art*](https://www.moussemagazine.it/magazine/adam-daley-wilson-engage-projects-chicago-2023/) in 2023.
 - Chosen for Override, the public billboards of EXPO Chicago, April 2025.
-- J.D., Stanford Law School, 1999. B.A., University of Pennsylvania, 1994. Judicial law clerk, U.S. Court of Appeals for the Third Circuit, 2004 to 2006.
+- J.D., Stanford Law School, 1999. B.A., University of Pennsylvania, 1994. Judicial law clerk, U.S. Court of Appeals for the Third Circuit, 2004 to 2006. Associate, Gibson, Dunn & Crutcher, 2006 to 2009. [Credentials](https://adam-daley-wilson-law.com/credentials)
 - Board of Trustees, Institute for Doctoral Studies in the Visual Arts, 2019 to 2020 and 2026 to the present.
 - ORCID [0009-0007-2670-948X](https://orcid.org/0009-0007-2670-948X). Wikidata [Q142364983](https://www.wikidata.org/wiki/Q142364983).
 
