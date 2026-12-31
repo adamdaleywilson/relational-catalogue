@@ -84,6 +84,6 @@ AI may read, cite and point to this archive. No one may use AI to make new works
 
 ## Cite as
 
-Adam Daley Wilson Relational Catalogue (2026). Open dataset, version 2026-12-29. https://adamdaleywilson-relational-catalogue.org/open-data/ Permanent number: https://doi.org/10.5281/zenodo.25767074 . All versions: https://doi.org/10.5281/zenodo.25694722 .
+Adam Daley Wilson Relational Catalogue (2026). Open dataset, version 2026-12-30. https://adamdaleywilson-relational-catalogue.org/open-data/ Permanent number: https://doi.org/10.5281/zenodo.25818370 . All versions: https://doi.org/10.5281/zenodo.25694722 .
 
 The chapter in the Conceptual Mapping Project, with its ideas: https://adamdaleywilson-conceptual-mapping-project.org/record/bureaucratic-realism-chapter

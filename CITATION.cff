@@ -6,11 +6,11 @@ authors:
   - family-names: "Daley Wilson"
     given-names: "Adam"
     orcid: "https://orcid.org/0009-0007-2670-948X"
-version: "2026-12-29"
-date-released: 2026-12-29
+version: "2026-12-30"
+date-released: 2026-12-30
 url: "https://adamdaleywilson-relational-catalogue.org/open-data/"
 abstract: "The open dataset of the Adam Daley Wilson Relational Catalogue: 751 artworks, 300 writings, 59 individual performances, 15 exhibitions and 37 terms and ideas by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 3,458 connections between them in the tables, each with its reason and evidence, and 19566 readings through 37 vectors (philosophy, law, language, science, art history and more)."
-doi: 10.5281/zenodo.25767074
+doi: 10.5281/zenodo.25818370
 license: CC-BY-4.0
 repository-code: "https://github.com/adamdaleywilson/relational-catalogue"
 references:

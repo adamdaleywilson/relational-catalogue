@@ -3,7 +3,7 @@
  "title": "Adam Daley Wilson Relational Catalogue: open dataset",
  "description": "The open dataset of the Adam Daley Wilson Relational Catalogue: 751 artworks, 300 writings, 59 individual performances, 15 exhibitions and 37 terms and ideas by the conceptual artist and appellate lawyer Adam Daley Wilson (born 1971), with 3,458 connections between them in the tables, each with its reason and evidence, and 19566 readings through 37 vectors (philosophy, law, language, science, art history and more). What the tables hold: all 751 artworks (4 works that the site keeps apart are listed without ideas or connections), 273 of the 300 writings and 35 of the 37 terms and ideas (the other writings and terms are kept apart on the site and are not in the tables); 65 rows for the 59 individual performances, because parts of larger performances and second entries have rows of their own; and 3,458 of the 16,151 recorded connections, the ones that say something about two records in the tables (a photograph of a work is not repeated). Of the 751 artworks in the table, 750 have a year, 678 a medium in a source’s own words (748 have a kind of medium) and 350 a size; the rest are named in the column not_yet_recorded. Source tiers: A = stated by Adam Daley Wilson; B = stated by a third party; C = inferred from the evidence. Status \"proposed\" means that a person has not yet confirmed it. An empty cell means that the archive does not know.",
  "homepage": "https://adamdaleywilson-relational-catalogue.org/",
- "version": "2026-12-29",
+ "version": "2026-12-30",
  "keywords": [
   "conceptual art",
   "text-based art",
@@ -30,7 +30,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 584137,
+   "bytes": 536817,
    "rows": 751,
    "schema": {
     "fields": [
